@@ -1,0 +1,20 @@
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / local DB
+.env
+backend/.env
+backend/app.db
+backend/app.db-shm
+backend/app.db-wal
+
+# OS/editor
+.DS_Store
+*.log
